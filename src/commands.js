@@ -22,3 +22,4 @@ export function registerCommands(bot) {
 
   bot.on("message:text", (ctx) => ctx.reply(ctx.message.text))
 }
+commands.js
